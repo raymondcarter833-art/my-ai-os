@@ -1,1 +1,1 @@
-# my-ai-os
+# My AI OS
