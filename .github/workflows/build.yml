@@ -11,7 +11,7 @@ jobs:
       - name: Build ISO in Debian container
         run: |
           mkdir -p build
-          docker run --rm --privileged -v "$PWD/build":/build -w /build debian:trixie bash -c "apt-get update && apt-get install -y live-build && lb config --distribution trixie --binary-images iso-hybrid --archive-areas main && lb build"
+          docker run --rm --privileged -v "$PWD":/src -v "$PWD/build":/build -w /build debian:trixie bash -c "apt-get update && apt-get install -y live-build && lb config --distribution trixie --binary-images iso-hybrid --archive-areas main && cp -r /src/config/. /build/config/ && lb build"
       - uses: actions/upload-artifact@v4
         with:
           name: ai-os-iso
