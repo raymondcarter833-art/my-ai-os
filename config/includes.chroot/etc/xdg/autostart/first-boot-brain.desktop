@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Set up AI brain
+Exec=xfce4-terminal --title="Setting up AI brain" -e "sh /usr/local/bin/first-boot-brain.sh"
+Terminal=false
