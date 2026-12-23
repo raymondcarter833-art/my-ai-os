@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=AI Assistant
+Comment=Chat with your AI assistant
+Exec=python3 /usr/local/bin/ai-assistant.py
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;
