@@ -1,6 +1,5 @@
 
 # My AI OS
-
 An AI-powered operating system, built on Debian Linux. It's an early prototype and I'm looking for testers.
 
 ## What it does
